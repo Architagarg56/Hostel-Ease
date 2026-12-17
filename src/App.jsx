@@ -9,7 +9,7 @@ import Sidebar from "./components/Sidebar.jsx";
 import Login from "./components/Login.jsx";
 const HostelAI = lazy(() => import("./components/HostelAI.jsx"));
 const FeatureHub = lazy(() => import("./components/FeatureHub.jsx"));
-
+// more of the functions added;
 const initialStudents = [
   { id: "ST-1001", name: "Aarav Sharma", room: "A-204", course: "B.Tech CSE", status: "Active", due: "₹0" },
   { id: "ST-1002", name: "Meera Kapoor", room: "B-108", course: "B.Tech ECE", status: "Active", due: "₹2,500" },
@@ -239,4 +239,5 @@ export default function App(){
   if (!knownPages.includes(currentPage) || !(roleAllowed[user.role] || roleAllowed.student).includes(currentPage)) return <Navigate to="/dashboard" replace />;
 
   return <AppWorkspace user={user} token={token} onLogout={logout}/>;
+
 }
