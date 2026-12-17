@@ -1,0 +1,16 @@
+<<<<<<< HEAD
+node_modules/
+dist/
+.env
+.env.local
+=======
+node_modules
+dist
+.env
+.env.*
+!.env.example
+server/.env
+server/node_modules
+.DS_Store
+coverage
+>>>>>>> 25f95c59019ade7e2bb916a781e90c3733b59b55
