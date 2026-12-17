@@ -57,7 +57,7 @@ Open `http://localhost:5173`.
 All protected endpoints require `Authorization: Bearer <token>`.
 
 | Method | Endpoint | Purpose |
-|---|---|---|
+|---|---|---| 
 | GET | `/api/health` | API health |
 | POST | `/api/auth/register` | Register a student |
 | POST | `/api/auth/login` | Login |
